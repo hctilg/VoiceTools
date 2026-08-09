@@ -112,7 +112,11 @@ body {
 }
 
 #frist-note .content {
-  display: contents;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 20px;
+  max-width: 1000px;
+  overflow: hidden auto;
 }
 
 #frist-note input[type="button"] {
