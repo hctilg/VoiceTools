@@ -2,7 +2,7 @@
   "name": "Free Voice Tools",
   "short_name": "Voice Tools",
   "description": "Free real-time voice pitch, tone and volume analyzer for voice therapy, speech practice and gender-affirming voice training.",
-  "start_url": ".",
+  "start_url": "/",
   "categories": [
     "health",
     "medical",
