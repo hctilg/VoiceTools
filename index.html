@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=7"/>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Free Voice Tools - Real-time Pitch, Tone, & Volume analyser for voice therapy.</title>
+    <meta name="description" content="Free real-time voice pitch, tone and volume analyzer for voice therapy, speech practice and gender-affirming voice training."/>
+    <meta name="keywords" content="voice therapy, voice tools, voice training, voice recorder, pitch analyzer, pitch detector, pitch monitor, pitch graph, voice pitch, frequency analyzer, fundamental frequency, F0 analyzer, voice analysis, voice feedback, real-time pitch, real-time analyzer, volume analyzer, speech analysis, phonetics, phonetic sentences, vocal exercises, vocal training, speech therapy, speech practice, gender voice, gender perception, voice feminization, voice masculinization, transgender voice, trans voice, non-binary voice, MTF voice, FTM voice, voice resonance, vocal resonance, tone generator, tone matching, voice coach, microphone analyzer, audio analysis, voice monitor, hearing feedback, accessible tools, assistive technology, transgender, trans voice, voice transition, voice transition training, voice feminization, voice masculinization, gender affirming voice, gender affirming care, voice dysphoria, gender dysphoria, MTF voice training, FTM voice training, non-binary voice"/>
+
+    <!-- SEO -->
+    <meta name="author" content="Hctilg"/>
+    <meta name="application-name" content="Voice Tools"/>
+
+    <meta name="robots" content="index,follow"/>
+    <link rel="canonical" href="https://hctilg.github.io/VoiceTools"/>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Free Voice Tools"/>
+    <meta property="og:url" content="https://hctilg.github.io/VoiceTools"/>
+    <meta property="og:title" content="Free Voice Tools | Real-Time Voice Pitch Analyzer"/>
+    <meta property="og:description" content="Free real-time voice pitch, tone and volume analyzer for voice therapy, speech practice and gender-affirming voice training."/>
+    <meta property="og:image" content="https://hctilg.github.io/VoiceTools/icons/orginal-icon.png"/>
+
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Free Voice Tools"/>
+    <meta name="twitter:description" content="Real-time voice pitch, tone and volume analyzer for voice therapy and gender-affirming voice training."/>
+    <meta name="twitter:image" content="https://hctilg.github.io/VoiceTools/icons/orginal-icon.png"/>
+
+    <!-- favicon.io/favicon-converter helped me. -->
+    <link rel="manifest" href="src/manifest.json"/>
+    <meta name="theme-color" content="#214250"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="src/icons/apple-touch-icon.png"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="src/icons/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="src/icons/favicon-16x16.png"/>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+
+    <link rel="stylesheet" href="src/style.css"/>
+  </head>
+  <body>
+    <footer id="navbar">
+      <input id="reload" type="button" value="Apply now" style="display: none;" />
+      <input id="reset-reload" type="button" value="Clear Cache" style="display: none;" />
+      <button id="btn-pitch" style="display: none;">
+        <svg width="800px" height="800px" style="transform: rotate(180deg);" viewBox="0 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(-2 -4)">
+            <path d="M21,11c-2.25,0-2.25,2-4.5,2s-2.25-2-4.5-2-2.25,2-4.5,2S5.25,11,3,11" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            <path d="M3,5C5.25,5,5.25,7,7.5,7S9.75,5,12,5s2.26,2,4.51,2S18.75,5,21,5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            <path d="M21,17c-2.25,0-2.25,2-4.5,2s-2.25-2-4.5-2-2.25,2-4.5,2S5.25,17,3,17" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </svg>
+        <span>Pitch</span>
+      </button>
+      <button id="btn-spectrum">
+        <svg width="800px" height="800px" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+          <g>
+            <path fill="#222222" fill-opacity="1" stroke="none" stroke-width="0px" d="M 0 2 L 0 18 L 20 18 L 20 17 L 1 17 L 1 2 L 0 2 z M 6.5488281 4.5019531 C 5.8458319 4.4323466 5.2057766 4.7268184 4.6699219 5.1386719 C 4.1340672 5.5505253 3.6774552 6.0906407 3.2929688 6.6289062 C 2.5239957 7.7054374 2.0429686 8.796875 2.0429688 8.796875 A 0.50083746 0.50083746 0 1 0 2.9570312 9.203125 C 2.9570312 9.203125 3.4099649 8.1873491 4.1074219 7.2109375 C 4.4561503 6.7227317 4.8650628 6.2519705 5.2792969 5.9335938 C 5.693531 5.6152169 6.087028 5.4619915 6.4511719 5.4980469 C 6.7808461 5.5306893 7.0467739 5.7517197 7.3339844 6.21875 C 7.6211948 6.6857803 7.8756137 7.357402 8.1230469 8.0585938 C 8.3704801 8.7597853 8.613127 9.4902642 8.9375 10.113281 C 9.261873 10.736298 9.6886499 11.303136 10.371094 11.484375 C 10.957313 11.640059 11.506032 11.533335 11.927734 11.298828 C 12.349437 11.064322 12.663555 10.73175 12.947266 10.427734 C 13.230976 10.123719 13.48603 9.8450289 13.722656 9.6796875 C 13.959282 9.5143461 14.140309 9.4487657 14.419922 9.4941406 C 14.675093 9.5355496 15.083852 9.7614187 15.501953 10.119141 C 15.920054 10.476862 16.354261 10.951262 16.738281 11.419922 C 17.506322 12.357241 18.076172 13.265625 18.076172 13.265625 A 0.50083746 0.50083746 0 1 0 18.923828 12.734375 C 18.923828 12.734375 18.327086 11.77828 17.511719 10.783203 C 17.104035 10.285664 16.642418 9.7770049 16.154297 9.359375 C 15.666176 8.9417451 15.15809 8.5996578 14.580078 8.5058594 C 14.026507 8.4160274 13.525924 8.5950194 13.150391 8.8574219 C 12.774857 9.1198244 12.487587 9.4518778 12.214844 9.7441406 C 11.9421 10.036403 11.685771 10.285986 11.441406 10.421875 C 11.197041 10.557764 10.983687 10.609845 10.628906 10.515625 C 10.37035 10.446959 10.094755 10.166253 9.8261719 9.6503906 C 9.5575887 9.134528 9.3169381 8.434582 9.0664062 7.7246094 C 8.8158746 7.0146367 8.5563158 6.2930874 8.1875 5.6933594 C 7.8186842 5.0936314 7.2862941 4.5749726 6.5488281 4.5019531 z"/>
+          </g>
+        </svg>
+        <span>Spectrum</span>
+      </button>
+      <button id="btn-spectrogram">
+        <svg style="transform:scale(-1, 1);" width="800px" height="800px" viewBox="0 0 512 512" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;" version="1.1" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+          <g style="display:inline" transform="translate(1e-4,-8192)">
+            <g transform="translate(225.02,8257.64)">
+              <path d="m 0,-35.643 h 47.751 c 9.826,0 17.82,7.994 17.82,17.82 C 65.571,-7.996 57.577,0 47.751,0 H 0 c -9.826,0 -17.82,-7.996 -17.82,-17.823 0,-9.826 7.994,-17.82 17.82,-17.82 M 0,30 h 47.751 c 26.368,0 47.82,-21.454 47.82,-47.823 0,-26.368 -21.452,-47.82 -47.82,-47.82 H 0 c -26.368,0 -47.82,21.452 -47.82,47.82 C -47.82,8.546 -26.368,30 0,30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8281.37)">
+              <path d="m 0,-30 h -49.696 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8228.27)">
+              <path d="m 0,-30 h -95.846 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8420.16)">
+              <path d="m 0,-30 h -49.696 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8367.06)">
+              <path d="m 0,-30 h -95.846 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8558.94)">
+              <path d="m 0,-30 h -49.696 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8505.85)">
+              <path d="m 0,-30 h -95.846 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8697.73)">
+              <path d="m 0,-30 h -49.696 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(112.586,8644.63)">
+              <path d="m 0,-30 h -95.846 c -8.284,0 -15,6.716 -15,15 0,8.284 6.716,15 15,15 H 0 C 8.284,0 15,-6.716 15,-15 15,-23.284 8.284,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(212.42,8391.21)">
+              <path d="m 0,-25.202 c 3.366,-3.366 7.84,-5.22 12.6,-5.22 h 110.868 c 4.76,0 9.235,1.854 12.601,5.221 3.366,3.365 5.219,7.84 5.219,12.602 0,4.759 -1.854,9.234 -5.219,12.599 -3.366,3.366 -7.841,5.22 -12.601,5.22 H 12.6 C 7.84,5.22 3.365,3.366 0,0.001 c -3.366,-3.366 -5.22,-7.842 -5.22,-12.602 0,-4.76 1.854,-9.235 5.22,-12.601 M 12.6,35.22 h 110.868 c 12.772,0 24.781,-4.974 33.814,-14.006 9.032,-9.033 14.006,-21.042 14.006,-33.815 0,-12.774 -4.974,-24.783 -14.006,-33.814 -9.032,-9.032 -21.041,-14.007 -33.814,-14.007 H 12.6 c -12.773,0 -24.782,4.975 -33.813,14.006 -9.033,9.032 -14.007,21.041 -14.007,33.817 0,12.772 4.974,24.78 14.007,33.814 9.032,9.031 21.041,14.005 33.813,14.005" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(212.419,8530)">
+              <path d="m 0,-25.202 c 3.366,-3.366 7.841,-5.22 12.601,-5.22 H 176.34 c 4.76,0 9.236,1.854 12.601,5.219 3.366,3.365 5.219,7.841 5.219,12.603 0,4.76 -1.853,9.235 -5.219,12.6 -3.366,3.366 -7.841,5.22 -12.601,5.22 H 12.601 C 7.841,5.22 3.367,3.366 0,-0.001 c -3.365,-3.365 -5.219,-7.84 -5.219,-12.601 0,-4.76 1.854,-9.235 5.219,-12.6 M 12.601,35.22 H 176.34 c 12.774,0 24.783,-4.975 33.814,-14.006 9.032,-9.031 14.006,-21.04 14.006,-33.814 0,-12.775 -4.974,-24.785 -14.006,-33.817 -9.032,-9.031 -21.041,-14.005 -33.814,-14.005 H 12.601 c -12.772,0 -24.781,4.974 -33.814,14.006 -9.032,9.033 -14.006,21.042 -14.006,33.816 0,12.773 4.974,24.782 14.006,33.813 9.032,9.032 21.041,14.007 33.814,14.007" style="fill-rule:nonzero"/>
+            </g>
+            <g transform="translate(462.44,8638.36)">
+              <path d="m 0,35.642 h -237.42 c -9.826,0 -17.82,-7.995 -17.82,-17.822 0,-9.825 7.994,-17.82 17.82,-17.82 H 0 c 9.826,0 17.82,7.995 17.82,17.822 0,9.826 -7.994,17.82 -17.82,17.82 M 0,-30 h -237.42 c -26.368,0 -47.82,21.453 -47.82,47.822 0,26.368 21.452,47.82 47.82,47.82 H 0 C 26.368,65.642 47.82,44.189 47.82,17.82 47.82,-8.547 26.368,-30 0,-30" style="fill-rule:nonzero"/>
+            </g>
+          </g>
+        </svg>
+        <span>Spectrogram</span>
+      </button>
+      <button id="btn-harmonics">
+        <svg width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <line fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="round" x1="12" x2="12" y1="2" y2="22"/>
+          <line fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="round" x1="22" x2="2" y1="12" y2="12"/>
+          <path fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="round" d="M12.11219,12c1.91576,0,3.59445-1.63936,4.09832-3.91779l.12716-.575A4.01958,4.01958,0,0,1,20,4.05862h0"/>
+          <path fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="round" d="M11.88781,12.05862,12,12a4.67061,4.67061,0,0,0-4.21051,3.91779l-.12716.575A4.01958,4.01958,0,0,1,4,19.94138H4"/>
+        </svg>
+        <span>Harmonics</span>
+      </button>
+      <button id="btn-volume">
+        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12.1402 4.90978C11.426 5.25674 10.5209 5.85164 9.2311 6.70205L9.01216 6.84641C8.9955 6.8574 8.97905 6.86824 8.96283 6.87895C8.58263 7.12974 8.31931 7.30343 8.03077 7.43078C7.74641 7.55627 7.44756 7.64593 7.14108 7.69768C6.83009 7.7502 6.51464 7.75013 6.05918 7.75004C6.03974 7.75004 6.02004 7.75003 6.00008 7.75003C4.55641 7.75003 4.06911 7.76631 3.6548 7.958C3.25445 8.14323 2.82804 8.54443 2.6188 8.93278C2.40052 9.33789 2.36045 9.75309 2.2834 11.0173C2.26225 11.3642 2.25 11.6968 2.25 12C2.25 12.3033 2.26225 12.6358 2.2834 12.9828C2.36045 14.247 2.40052 14.6622 2.6188 15.0673C2.82804 15.4556 3.25445 15.8568 3.6548 16.0421C4.06911 16.2338 4.55641 16.25 6.00008 16.25C6.02004 16.25 6.03973 16.25 6.05917 16.25C6.51464 16.2499 6.83009 16.2499 7.14108 16.3024C7.44756 16.3541 7.74641 16.4438 8.03077 16.5693C8.31931 16.6966 8.58263 16.8703 8.96282 17.1211C8.97905 17.1318 8.99549 17.1427 9.01216 17.1537L9.2311 17.298C10.5209 18.1484 11.426 18.7433 12.1402 19.0903C12.8525 19.4363 13.2087 19.4502 13.4578 19.3651C13.5952 19.3183 13.7297 19.2498 13.8485 19.1664C14.0651 19.0141 14.2626 18.7195 14.4015 17.9482C14.541 17.1733 14.5924 16.1014 14.6635 14.5706C14.7156 13.451 14.75 12.5118 14.75 12C14.75 11.4883 14.7156 10.549 14.6635 9.42946C14.5924 7.89871 14.541 6.82677 14.4015 6.05188C14.2626 5.28052 14.0651 4.98595 13.8485 4.8337C13.7297 4.75023 13.5952 4.68181 13.4578 4.63492C13.2087 4.54989 12.8525 4.56376 12.1402 4.90978ZM11.4848 3.56055C12.3108 3.15928 13.1241 2.9361 13.9423 3.21531C14.2142 3.30809 14.4759 3.44128 14.7109 3.60646C15.417 4.10266 15.7159 4.88667 15.8778 5.78612C16.037 6.67048 16.0914 7.84243 16.1592 9.30232L16.1619 9.35983C16.2137 10.4748 16.25 11.448 16.25 12C16.25 12.552 16.2137 13.5253 16.1619 14.6402L16.1592 14.6977C16.0914 16.1576 16.037 17.3296 15.8778 18.2139C15.7159 19.1134 15.417 19.8974 14.7109 20.3936C14.4759 20.5588 14.2142 20.692 13.9423 20.7848C13.1241 21.064 12.3108 20.8408 11.4848 20.4395C10.6712 20.0443 9.68413 19.3934 8.45327 18.5819L8.18647 18.4059C7.73856 18.1106 7.58448 18.0119 7.42513 17.9416C7.25452 17.8663 7.0752 17.8125 6.89132 17.7814C6.71956 17.7524 6.5366 17.75 6.00008 17.75C5.94569 17.75 5.89203 17.7501 5.83907 17.7501C4.62215 17.7507 3.77659 17.7512 3.02496 17.4034C2.33016 17.082 1.66141 16.4527 1.29828 15.7788C0.905663 15.0501 0.859593 14.2881 0.794087 13.2045C0.791489 13.1615 0.788861 13.1181 0.786179 13.0741C0.763733 12.7058 0.75 12.3416 0.75 12C0.75 11.6585 0.763733 11.2943 0.786179 10.926C0.788861 10.882 0.791489 10.8385 0.794087 10.7955C0.859593 9.712 0.905663 8.94996 1.29828 8.22128C1.66141 7.54732 2.33016 6.9181 3.02496 6.59664C3.77659 6.24889 4.62215 6.24933 5.83906 6.24998C5.89203 6.25 5.94569 6.25003 6.00008 6.25003C6.5366 6.25003 6.71956 6.24762 6.89132 6.21862C7.0752 6.18757 7.25452 6.13377 7.42513 6.05848C7.58448 5.98815 7.73856 5.88945 8.18647 5.59411L8.45328 5.4182C9.68414 4.60662 10.6712 3.95576 11.4848 3.56055ZM19.5199 5.42408C19.8381 5.1589 20.311 5.2019 20.5762 5.52011L20 6.00024C20.5762 5.52011 20.5762 5.52011 20.5762 5.52011L20.5773 5.52148L20.5786 5.52303L20.5816 5.52664L20.5891 5.53591C20.5948 5.543 20.6018 5.55194 20.6102 5.56272C20.6269 5.5843 20.6486 5.6133 20.6748 5.64986C20.727 5.723 20.7966 5.8264 20.8775 5.96125C21.0394 6.23106 21.2462 6.62623 21.45 7.15601C21.8582 8.21738 22.25 9.80868 22.25 12.0002C22.25 14.1918 21.8582 15.7831 21.45 16.8445C21.2462 17.3743 21.0394 17.7694 20.8775 18.0392C20.7966 18.1741 20.727 18.2775 20.6748 18.3506C20.6486 18.3872 20.6269 18.4162 20.6102 18.4378C20.6052 18.4442 20.6007 18.45 20.5966 18.4551C20.5939 18.4586 20.5914 18.4617 20.5891 18.4646L20.5816 18.4739L20.5786 18.4775L20.5773 18.479C20.5773 18.479 20.5762 18.4804 20 18.0002L20.5762 18.4804C20.311 18.7986 19.8381 18.8416 19.5199 18.5764C19.2032 18.3125 19.1591 17.8429 19.42 17.5247M19.42 17.5247C19.42 17.5247 19.4218 17.5224 19.4235 17.5202C19.4288 17.5134 19.4393 17.4996 19.4542 17.4788C19.4839 17.4371 19.5315 17.367 19.5913 17.2675C19.7106 17.0686 19.8788 16.7512 20.05 16.306C20.3918 15.4174 20.75 14.0087 20.75 12.0002C20.75 9.99181 20.3918 8.58311 20.05 7.69448C19.8788 7.24926 19.7106 6.93192 19.5913 6.73299C19.5315 6.63347 19.4839 6.56343 19.4542 6.52172C19.4393 6.50086 19.4288 6.48709 19.4235 6.48024C19.4218 6.47803 19.42 6.47578 19.42 6.47578L19.4235 6.48024L19.422 6.47812L19.42 6.47578C19.1591 6.15763 19.2032 5.68797 19.5199 5.42408M17.6358 8.34463C17.9979 8.14347 18.4545 8.27392 18.6556 8.63601L18.0276 8.9849C18.6556 8.63602 18.6556 8.63601 18.6556 8.63601L18.6563 8.63732L18.6571 8.63872L18.6588 8.64176L18.6626 8.64888L18.6723 8.66723C18.6795 8.6813 18.6884 8.69906 18.6986 8.72057C18.7191 8.76359 18.7451 8.82159 18.7745 8.89514C18.8333 9.0423 18.9059 9.25124 18.9765 9.52646C19.1178 10.0774 19.25 10.8901 19.25 12.0002C19.25 13.1104 19.1178 13.9231 18.9765 14.474C18.9059 14.7492 18.8333 14.9582 18.7745 15.1053C18.7451 15.1789 18.7191 15.2369 18.6986 15.2799C18.6884 15.3014 18.6795 15.3192 18.6723 15.3333L18.6626 15.3516L18.6588 15.3587L18.6571 15.3618L18.6563 15.3632C18.6563 15.3632 18.6556 15.3645 18.0276 15.0156L18.6556 15.3645C18.4545 15.7266 17.9979 15.857 17.6358 15.6559C17.2768 15.4564 17.1455 15.0058 17.3393 14.6453L17.3443 14.635C17.3512 14.6206 17.3643 14.5919 17.3818 14.5483C17.4167 14.4611 17.4691 14.3137 17.5235 14.1015C17.6322 13.6774 17.75 12.9901 17.75 12.0002C17.75 11.0104 17.6322 10.3231 17.5235 9.89902C17.4691 9.68675 17.4167 9.53944 17.3818 9.45222C17.3643 9.40858 17.3512 9.37986 17.3443 9.36547L17.3393 9.35523C17.1455 8.99465 17.2768 8.54408 17.6358 8.34463Z" fill="#1C274C"/>
+        </svg>
+        <span>Volume</span>
+      </button>
+      <button id="btn-settings">
+        <svg width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <g>
+            <path fill-rule="evenodd" fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="bevel" d="M10.43,3.39l.09-.22a2,2,0,0,1,3.73.16l.07.23A2,2,0,0,0,17,4.8l.21-.09a2,2,0,0,1,2.53,2.75l-.11.21a2,2,0,0,0,1,2.76l.22.09a2,2,0,0,1-.16,3.73l-.23.07A2,2,0,0,0,19.2,17l.09.21a2,2,0,0,1-2.75,2.53l-.21-.11a2,2,0,0,0-2.76,1l-.09.22a2,2,0,0,1-3.73-.16l-.07-.23A2,2,0,0,0,7,19.2l-.21.09a2,2,0,0,1-2.53-2.75l.11-.21a2,2,0,0,0-1-2.76l-.22-.09a2,2,0,0,1,.16-3.73l.23-.07A2,2,0,0,0,4.8,7l-.09-.21A2,2,0,0,1,7.46,4.28l.21.11A2,2,0,0,0,10.43,3.39Z"/>
+            <circle fill="none" stroke="#000000" stroke-width="1.5px" stroke-linecap="round" stroke-linejoin="bevel" cx="12" cy="12" r="3.91"/>
+          </g>
+        </svg>
+        <span>Settings</span>
+      </button>
+    </footer>
+    <section id="mic-suspended" class="hide">
+      <label for="mic-accept">
+        <p>Microphone access is required to use this application.</p>
+        <input type="button" name="mic-accept" id="mic-accept" value="OK"/>
+      </label>
+    </section>
+    <section id="frist-note" class="hide">
+      <div class="content">
+        <h2>Pay attention to these points:</h2>
+        <p>Headphones help prevent speaker feedback.</p>
+      </div>
+      <input type="button" name="fristnoteaccept" id="fristnoteaccept" value="OK"/>
+    </section>
+    <section id="pages">
+      <div class="page active" id="page-pitch">     
+        <section class="metrics" aria-label="pitch metrics">
+          <article><span>Pitch</span><strong><b id="pitch">—</b> Hz</strong></article>
+          <article><span>Note</span><strong id="note">—</strong><small id="cents">0 cents</small></article>
+          <article><span>Confidence</span><strong id="confidence">0%</strong></article>
+          <article><span>State</span><strong id="state" data-state="silence">Silence</strong></article>
+        </section>
+        <button id="start-pitch" class="start-btn">Start</button>
+        <canvas id="pitch-graph" aria-label="scrolling pitch graph"></canvas>
+      </div>
+      <div class="page" id="page-spectrum">
+        <button id="start-spectrum" class="start-btn">Start</button>
+        <canvas id="spectrum"></canvas>
+      </div>
+      <div class="page" id="page-spectrogram">
+        <button id="start-spectrogram" class="start-btn">Start</button>
+        <canvas id="spectrogram"></canvas>
+      </div>
+      <div class="page" id="page-harmonics">
+        <button id="start-harmonics" class="start-btn">Start</button>
+        <canvas id="harmonics"></canvas>
+      </div>
+      <div class="page" id="page-volume">
+        <button id="start-volume" class="start-btn">Start</button>
+        <canvas id="volume-chart"></canvas>
+      </div>
+      <div class="page" id="page-settings">
+        <h1 class="title">Settings</h1>
+        <button id="install-btn" hidden>Install App</button>
+        <button id="switch-theme">
+          <svg id="ic-system-theme" width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <g>
+              <polygon fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" points="19.07 14.93 22 12 19.07 9.07 19.07 4.93 14.93 4.93 12 2 9.07 4.93 4.93 4.93 4.93 9.07 2 12 4.93 14.93 4.93 19.07 9.07 19.07 12 22 14.93 19.07 19.07 19.07 19.07 14.93"/>
+              <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" d="M12.5,7.05V17a5,5,0,0,0,0-9.9Z"/>
+            </g>
+          </svg>
+          <svg id="ic-light-theme" width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <g> 
+              <circle fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" cx="12" cy="12" r="7"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="12" y1="5" x2="12" y2="2"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="12" y1="22" x2="12" y2="19"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="19" y1="12" x2="22" y2="12"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="2" y1="12" x2="5" y2="12"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="16.95" y1="16.95" x2="19.07" y2="19.07"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="4.93" y1="4.93" x2="6.96" y2="6.96"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="7.05" y1="16.95" x2="4.93" y2="19.07"/>
+              <line fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" x1="19.07" y1="4.93" x2="16.95" y2="7.05"/>
+            </g>
+          </svg>
+          <svg id="ic-dark-theme" width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <g>
+              <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5px" fill-rule="evenodd" d="M4.79,17.17A10.3,10.3,0,0,1,8.4,3.06a10.47,10.47,0,0,1,3.35-1.27.94.94,0,0,1,.93,1.47,9.37,9.37,0,0,0,7.08,14.87.94.94,0,0,1,.56,1.65,10.87,10.87,0,0,1-1.41,1A10.3,10.3,0,0,1,4.79,17.17Z"/>
+            </g>
+          </svg>
+          <span id="theme_res">Loading...</span>
+        </button>
+        <div id="pitch-config">
+          <h3>Pitch Range Frequency (Hz):</h3>
+          <div class="min-max-slider" data-legendnum="2">
+            <input id="min-pitch-freq" class="min" name="min-pitch-freq" type="number" placeholder="Min" value="" step="1" min="0" max="" />
+            <input id="max-pitch-freq" class="max" name="max-pitch-freq" type="number" placeholder="Max" value="" step="1" min="" max="500" />
+          </div>
+        </div>
+        <div id="harmonic-config">
+          <h3>Harmonic Count (n):</h3>
+          <label for="harmonic-count">
+            <input id="harmonic-count" name="harmonic-count" type="range" step="1" min="1" max="12" />
+            <span id="harmonic-count-n">-</span>
+          </label>
+        </div>
+        <div id="volume-config"></div>
+        <div id="details">
+          <p class="license">Licensed By <a href="./LICENSE">MIT LICENSE</a></p>
+          <p class="source">Open Source <a href="https://github.com/hctilg/VoiceTools/">@hctilg/VoiceTools</a></p>
+          <p class="owner">Made By Me <a href="https://github.com/hctilg/">Hctilg</a> with 💜</p>
+          <p class="version">v1.0.0</p>
+        </div>
+      </div>
+    </section>
+    <script src="src/utils/chroma.js"></script>
+    <script src="src//utils/dbfs2dbspl-r2r.js"></script>
+    <script src="src/utils/spectrogram.js"></script>
+    <script src="src/app.js" type="module"></script>
+    <!-- <script disable-devtool-auto src="src/disable-devtool@latest.min.js"></script> -->
+    <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Free Voice Tools",
+  "url":"https://hctilg.github.io/VoiceTools",
+  "applicationCategory":"HealthApplication",
+  "operatingSystem":"Any",
+  "browserRequirements":"Requires JavaScript and microphone access",
+  "description":"A real-time voice pitch, tone and volume analyzer for voice therapy, speech practice and gender-affirming voice training.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "featureList":[
+    "Real-time pitch analysis",
+    "Voice recorder",
+    "Voice playback",
+    "Pitch graph",
+    "Tone generator",
+    "Volume analyzer",
+    "Speech practice",
+    "Voice therapy tool",
+    "Gender-affirming voice training"
+  ]
+}
+  </script>
+  </body>
+</html>
