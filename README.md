@@ -27,7 +27,7 @@ cd VoiceTools/
 python3 -m http.server 3125
 ```
 
-Open `[http://localhost:3125](http://localhost:3125)`, and grant microphone permission.
+Open [`http://localhost:3125`](http://localhost:3125), and grant microphone permission.
 
 ## Pitch Pipeline
 
