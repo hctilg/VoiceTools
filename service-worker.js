@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-voice-tools-v1.0.0";
+const CACHE_NAME = "open-voice-tools-v1.0.0-test-qaxswedcckmlrhpwjragjwepogwepojjqwDOJK";
 
 // Run this shell script:
 // echo "const FILES = [" && echo '  "./",' && find . -type f -not -path '*/\.*' -printf '  "./%P",\n' | sed '$ s/,$//' && echo "];";
